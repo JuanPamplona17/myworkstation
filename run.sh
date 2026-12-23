@@ -49,12 +49,6 @@ else
   echo "Installing development tools..."
   install_packages "${DEV_TOOLS[@]}"
 
-  echo "Installing desktop environment..."
-  install_packages "${DESKTOP[@]}"
-
-  echo "Installing media packages..."
-  install_packages "${MEDIA[@]}"
-
   # Enable services
   echo "Configuring services..."
   for service in "${SERVICES[@]}"; do
