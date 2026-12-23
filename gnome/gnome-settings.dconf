@@ -1,0 +1,62 @@
+[caffeine]
+cli-toggle=false
+enable-fullscreen=false
+indicator-position-max=1
+inhibit-apps=@as []
+toggle-shortcut=['<Super>c']
+user-enabled=false
+
+[clipboard-indicator]
+cache-only-favorites=false
+clear-history=@as []
+clear-on-boot=false
+confirm-clear=false
+enable-keybindings=true
+excluded-apps=['org.keepassxc.KeePassXC', 'com.bitwarden.desktop']
+history-size=30
+move-item-first=true
+next-entry=@as []
+notify-on-clear=false
+notify-on-cycle=false
+paste-on-select=false
+prev-entry=@as []
+private-mode-binding=@as []
+toggle-menu=['<Alt>p']
+
+[tilingshell]
+edge-tiling-mode='default'
+enable-move-keybindings=false
+enable-screen-edges-windows-suggestions=true
+enable-snap-assistant-windows-suggestions=true
+enable-span-multiple-tiles=false
+enable-tiling-system=false
+enable-tiling-system-windows-suggestions=true
+inner-gaps=uint32 0
+last-version-name-installed='17.3'
+layouts-json='[{"id":"1365556","tiles":[{"x":0,"y":0,"width":1,"height":1,"groups":[]}]},{"id":"Layout 1","tiles":[{"x":0,"y":0,"width":0.5003255208333334,"height":1,"groups":[3]},{"x":0.5003255208333334,"y":0,"width":0.4996744791666666,"height":1,"groups":[3]}]},{"id":"2165374","tiles":[{"x":0,"y":0,"width":0.5061848958333334,"height":1,"groups":[1]},{"x":0.5061848958333334,"y":0,"width":0.4938151041666666,"height":0.5024038461538461,"groups":[2,1]},{"x":0.5061848958333334,"y":0.5024038461538461,"width":0.4938151041666666,"height":0.49759615384615385,"groups":[2,1]}]}]'
+outer-gaps=uint32 0
+overridden-settings='{"org.gnome.mutter":{"edge-tiling":"true"}}'
+override-alt-tab=false
+override-window-menu=false
+raise-together=true
+raise-together-current-monitor-only=false
+selected-layouts=[['2165374'], ['2165374']]
+show-indicator=false
+snap-assistant-threshold=30
+span-multiple-tiles-activation-key=['1']
+tiling-system-activation-key=['0']
+tiling-system-deactivation-key=['0']
+top-edge-maximize=true
+window-use-custom-border-color=false
+
+[vitals]
+fixed-widths=false
+gpu-colors=@as []
+hot-sensors=['__network-rx_max__', '_processor_usage_', '_memory_usage_']
+icon-style=0
+menu-centered=true
+monitor-cmd='flatpak run io.missioncenter.MissionCenter'
+show-battery=true
+show-gpu=true
+system-colors=@as []
+update-time=1
